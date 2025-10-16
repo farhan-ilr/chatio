@@ -1,0 +1,92 @@
+name: chatio
+description: "A new Flutter project."
+
+publish_to: 'none' # Remove this line if you wish to publish to pub.dev
+
+
+version: 1.0.0+1
+
+environment:
+  sdk: ^3.7.2
+
+dependencies:
+  flutter:
+    sdk: flutter
+  cupertino_icons: ^1.0.8
+  get: ^4.7.2
+  firebase_core: ^3.13.0
+  cloud_firestore: ^5.6.7
+  package_info_plus: ^8.3.0
+  lottie: ^3.3.1
+  firebase_auth: ^5.5.4
+  google_sign_in: ^6.3.0
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+
+  flutter_lints: ^5.0.0
+  flutter_launcher_icons: ^0.14.3
+
+flutter_launcher_icons:
+  android: true
+  ios: true
+  remove_alpha_ios: true
+  image_path_ios: "assets/logo/logo.png"
+  image_path: "assets/logo/logo.png"
+
+flutter:
+
+  uses-material-design: true
+
+
+  assets:
+    - assets/logo/
+    - assets/icons/
+    - assets/images/
+    - assets/gif/
+    - assets/lotties/
+
+
+
+  fonts:
+    - family: Poppins_bold
+      fonts:
+        - asset: assets/fonts/Poppins-Bold.ttf
+
+    - family: Poppins_light
+      fonts:
+        - asset: assets/fonts/Poppins-Light.ttf
+
+    - family: Poppins_regular
+      fonts:
+        - asset: assets/fonts/Poppins-Regular.ttf
+
+    - family: Poppins_medium
+      fonts:
+        - asset: assets/fonts/Poppins-Medium.ttf
+
+    - family: Poppins_semi_bold
+      fonts:
+        - asset: assets/fonts/Poppins-SemiBold.ttf
+
+    - family: gilory_bold
+      fonts:
+        - asset: assets/fonts/gilory_bold.ttf
+
+    - family: gilory_light
+      fonts:
+        - asset: assets/fonts/gilory_light.ttf
+
+    - family: gilory_medium
+      fonts:
+        - asset: assets/fonts/gilory_medium.ttf
+
+    - family: gilory_regular
+      fonts:
+        - asset: assets/fonts/gilory_regular.ttf
+
+    - family: gilory_semi_bold
+      fonts:
+        - asset: assets/fonts/gilory_semi_bold.ttf
+
